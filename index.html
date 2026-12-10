@@ -57,6 +57,13 @@ button{cursor:pointer}
 .gerr{color:var(--bad);min-height:1.5em;font-size:14px}
 .linkbtn{border:0;background:none;color:var(--mut);text-decoration:underline;padding:4px}
 </style>
+<style>
+.inst{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);border-radius:16px;padding:12px 12px 12px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:520px;margin:0 auto}
+.instt{flex:1;display:grid;font-size:14px;line-height:1.4}
+.instt b{font-size:15px}
+.instb{height:40px;padding:0 18px;border:0;border-radius:20px;background:var(--acc);color:#fff;font-weight:700;white-space:nowrap}
+.instx{width:36px;height:36px;border:0;background:none;color:inherit;font-size:16px;opacity:.7}
+</style>
 </head>
 <body>
 <style>
@@ -199,6 +206,11 @@ textarea{width:100%;min-height:72px;margin-top:10px;padding:10px;border-radius:1
     </form>
     <p class="gerr" id="gerr" role="alert"></p>
   </div>
+</div>
+<div id="inst" class="inst" hidden>
+  <div class="instt"><b>앱으로 설치하기</b><span id="insttx">홈 화면에 아이콘을 만들어 앱처럼 써요.</span></div>
+  <button id="instb" class="instb" type="button">설치</button>
+  <button id="instx" class="instx" type="button" aria-label="닫기">✕</button>
 </div>
 <main class="wrap">
   <div class="flts" id="flts"></div>
@@ -398,6 +410,22 @@ $('#lbdel').addEventListener('click',()=>{if(lbItem&&lbItem.startsWith('day:')){
   db.collection('items').onSnapshot(s=>{if(!s.metadata.fromCache)clearTimeout(timer);items=s.docs.map(d=>Object.assign({id:d.id},d.data()));loaded.i=true;render()},()=>{clearTimeout(timer);$('#list').innerHTML='<p class="msg">목록을 불러오지 못했어요.</p>'});
 })();
 }
+</script>
+<script>
+/* 설치 안내: 안드로이드는 설치 버튼, 아이폰은 홈 화면에 추가 방법 */
+(function(){
+  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  if(standalone)return;
+  try{if(localStorage.getItem('instHide')==='1')return}catch(e){}
+  const box=document.getElementById('inst'),btn=document.getElementById('instb'),tx=document.getElementById('insttx');
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  let ev=null;
+  document.getElementById('instx').onclick=()=>{box.hidden=true;try{localStorage.setItem('instHide','1')}catch(e){}};
+  if(ios){tx.textContent='사파리 아래쪽 공유 버튼(□↑)을 누르고 "홈 화면에 추가"를 고르세요.';btn.hidden=true;box.hidden=false;return}
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;box.hidden=false});
+  btn.onclick=async()=>{if(!ev)return;ev.prompt();const r=await ev.userChoice;ev=null;box.hidden=true};
+  addEventListener('appinstalled',()=>{box.hidden=true});
+})();
 </script>
 <script type="module" src="boot.js"></script>
 </body>
