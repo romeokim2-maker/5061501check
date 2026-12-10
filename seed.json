@@ -1,0 +1,1571 @@
+{
+"groups": {
+"m1": {
+"kind": "material",
+"order": 1,
+"title": "집 전체 공통"
+},
+"m2": {
+"kind": "material",
+"order": 2,
+"title": "거실 욕실"
+},
+"m3": {
+"kind": "material",
+"order": 3,
+"title": "안방 욕실"
+},
+"m4": {
+"kind": "material",
+"order": 4,
+"title": "주방"
+},
+"m5": {
+"kind": "material",
+"order": 5,
+"title": "현관·전실"
+},
+"m6": {
+"kind": "material",
+"order": 6,
+"title": "안방·베란다·세탁실"
+}
+},
+"items": {
+"c0-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-07",
+"order": 1,
+"title": "공정표에서 빠진 항목 정리",
+"detail": "• 안방 가벽·붙박이장, 현관 3연동 중문, 안방 세면기 이전, 에어컨 단내림, 싱크대 아일랜드가 모두 빠졌는지\n• 빠진 만큼 견적에서 금액이 빠졌는지 사장님께 확인",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c0-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-07",
+"order": 2,
+"title": "거실 욕실 파티션",
+"detail": "• 조적 반파티션 없이 유리만 (가로 750)\n• 샤워룸으로 진행하는 것 확정",
+"done": true,
+"photos": [],
+"note": "욕실은 샤워룸 만들기로."
+},
+"c0-3": {
+"kind": "check",
+"group": "",
+"date": "2026-12-07",
+"order": 3,
+"title": "시스템 에어컨 업체·인터넷 설치 결정",
+"detail": "• 시스템 에어컨 4대, 업체 결정\n• 인터넷·TV 선 위치도 같이 정하기",
+"done": true,
+"photos": [],
+"note": "건영에서 진행"
+},
+"c1-6": {
+"kind": "check",
+"group": "",
+"date": "2026-12-07",
+"order": 4,
+"title": "도시가스 계량기 제거",
+"detail": "• 가스 배관 끝이 막음 처리됐는지\n• 가스 냄새 없는지\n• 인덕션 쓰니까 가스레인지 자리 배관 정리",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c1-5": {
+"kind": "check",
+"group": "",
+"date": "2026-12-09",
+"order": 1,
+"title": "새 샤시 상태",
+"detail": "• 안방→베란다 샤시 하단 철거해서 바로 나갈 수 있게 됐는지\n• 터닝도어 1곳만 미스트 유리, 나머지는 투명\n• 창 크기: 거실 4850×2300, 주방 3400×1250, 입구방 2100×2300, 안쪽방 2700×1250",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c1-4": {
+"kind": "check",
+"group": "",
+"date": "2026-12-10",
+"order": 1,
+"title": "세면기·수전 배관 위치",
+"detail": "• 거실 욕실 세면기 CL-384, 수전 TB340 자리에 급수·배수 위치\n• 샤워 수전 TB600은 기존 높이 그대로\n• 안방 욕실 세면기는 기존 위치, 겸용 수전 N360\n• 싱크 수도 배관·앵글밸브 위치",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c1-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-11",
+"order": 1,
+"title": "욕실 2곳 방수",
+"detail": "• 바닥 전체 + 벽은 샤워 쪽 1.2m 이상, 나머지 30cm 이상 올라왔는지\n• 배수구 둘레·모서리 꼼꼼히 발랐는지\n• 2차 방수 후 물 채워 하루 이상 담수 시험 하는지 여쭤보기\n• 타일로 덮이니 꼭 사진",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c1-3": {
+"kind": "check",
+"group": "",
+"date": "2026-12-11",
+"order": 2,
+"title": "안방 베란다 우수관",
+"detail": "• 우수관 자리 점검구 만드는지\n• 우수관 둘레 방수·마감 상태\n• 비 올 때 물 빠지는 자리 막히지 않았는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c1-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-14",
+"order": 1,
+"title": "확장부 단열재",
+"detail": "• 거실·주방·입구방·안쪽방 확장부 바닥·벽·천장 단열재\n• 단열재 사이 틈은 폼으로 메웠는지\n• 결로 생기기 쉬운 창 둘레, 모서리 꼼꼼히\n• 덮이기 전에 사진",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c2-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-14",
+"order": 2,
+"title": "추가 콘센트 위치 표시",
+"detail": "• 벽에 펜으로 위치·높이 표시하고 사진 찍어 사장님께 전송 (한 개 10만 원)\n• 기존 2구→4구 교체는 안 되니 옆에 2구 추가\n• 침대 옆, TV, 책상, 식탁 쪽 먼저 생각하기",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c3-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-15",
+"order": 1,
+"title": "콘센트·스위치 위치와 높이",
+"detail": "• 표시한 자리에 박스가 들어갔는지\n• 문 열리는 쪽에 스위치가 가려지지 않는지\n• 스위치 높이가 방마다 같은지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c3-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-15",
+"order": 2,
+"title": "인덕션 전용 220V + 차단기",
+"detail": "• 인덕션 전용 선과 분전반 차단기가 따로 있는지\n• 콘센트 위치가 싱크대 하부장 안 맞는 자리인지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c3-3": {
+"kind": "check",
+"group": "",
+"date": "2026-12-15",
+"order": 3,
+"title": "세탁기·오븐·냉장고 콘센트",
+"detail": "• 세탁실 세탁기 새 자리 220V 증설\n• 기존 세탁기 자리 오븐용 콘센트\n• 싱크대 맞은편 냉장고 2대 220V, 싱크대 끝 타일 콘센트",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c3-4": {
+"kind": "check",
+"group": "",
+"date": "2026-12-15",
+"order": 4,
+"title": "안방 베란다 전기",
+"detail": "• 제습기 콘센트 1개\n• 전동 빨래건조대 220V\n• 스위치는 샤시 옆 벽",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c3-5": {
+"kind": "check",
+"group": "",
+"date": "2026-12-15",
+"order": 5,
+"title": "거실 욕실 거울장 안 콘센트",
+"detail": "• 거울 수납장 1300×600 안쪽 220V 콘센트\n• 거울장 하단 T3 간접등 선",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c3-7": {
+"kind": "check",
+"group": "",
+"date": "2026-12-15",
+"order": 6,
+"title": "전실·현관 전기",
+"detail": "• 전실 수납장 내부 콘센트\n• 현관·전실 원형 엣지 센서등 선\n• 전실 가벽 양쪽 220V",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c3-6": {
+"kind": "check",
+"group": "",
+"date": "2026-12-16",
+"order": 1,
+"title": "다운라이트 개수·위치",
+"detail": "• 전체 3인치 68~70개, 방마다 개수 세어 보기\n• 안방 8개, 시스템 에어컨 옆 3인치 2개씩\n• 거실 실링팬(로슬러 52\") 자리 선과 천장 보강",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c4-3": {
+"kind": "check",
+"group": "",
+"date": "2026-12-17",
+"order": 1,
+"title": "확장부 천장·벽 단열 마감",
+"detail": "• 거실·주방·입구방·안쪽방 확장부 단열 작업\n• 세탁실 13T 이지보드 단열",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c4-4": {
+"kind": "check",
+"group": "",
+"date": "2026-12-17",
+"order": 2,
+"title": "등박스 철거, 몰딩",
+"detail": "• 거실 등박스 자리 천장 평탄\n• 전체 PVC 슬림 마이너스 몰딩 들어갈 자리",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c4-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-18",
+"order": 1,
+"title": "방문 위치·크기",
+"detail": "• 입구방 문 위치\n• 문 크기가 기존과 같은지, 문 열리는 방향",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c4-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-21",
+"order": 1,
+"title": "전실 수납장 자리",
+"detail": "• 안쪽 깊이 1000, 하부 1200 비움(자전거)\n• 위 선반 2개",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c5-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-22",
+"order": 1,
+"title": "타일 품번",
+"detail": "• 거실 욕실 BT6150 600각\n• 현관·전실 BT6043 600각\n• 주방 벽 BT36051 300×600\n• 베란다·세탁실 BT33063 300각\n• 안방 욕실 바닥 BT395, 벽 BT37195\n• 박스 라벨 사진 찍어 두기",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c5-3": {
+"kind": "check",
+"group": "",
+"date": "2026-12-23",
+"order": 1,
+"title": "젠다이·욕실 창 막음",
+"detail": "• 거실 욕실 젠다이가 끝까지 이어졌는지\n• 아스펜 아이스버그 대리석",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c5-4": {
+"kind": "check",
+"group": "",
+"date": "2026-12-23",
+"order": 2,
+"title": "샤워 유리 자리 가로 750",
+"detail": "• 샤워 유리 자리 가로 750 줄자로 재기\n• 젠다이 부분 유리 따내기 자리",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c5-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-24",
+"order": 1,
+"title": "배수 확인",
+"detail": "• 욕실 바닥에 물 뿌려서 배수구로 다 빠지는지\n• 고이는 곳이 없는지 (특히 샤워 쪽)",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c5-5": {
+"kind": "check",
+"group": "",
+"date": "2026-12-24",
+"order": 2,
+"title": "줄눈 상태",
+"detail": "• 메지 아이보리, 빈 곳·갈라진 곳 없는지\n• 타일 줄이 반듯한지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c6-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-24",
+"order": 3,
+"title": "타일 깨짐·들뜸",
+"detail": "• 손가락으로 두드려 통통 빈 소리가 나는지\n• 모서리 깨짐, 높이 차이(턱)",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c7-3": {
+"kind": "check",
+"group": "",
+"date": "2026-12-28",
+"order": 1,
+"title": "베란다·세탁실 탄성코트",
+"detail": "• 무펄, 두 샘플 중 연한 색\n• 얼룩·뭉친 곳 없는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c7-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-29",
+"order": 1,
+"title": "문·문틀 필름, 현관문 필름",
+"detail": "• 문·문틀·문선 PS160\n• 현관 문 + 문틀 전면 PNT02\n• 필름 들뜸·기포·모서리 이음",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c6-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-29",
+"order": 2,
+"title": "문틀 상태",
+"detail": "• 문틀이 반듯한지, 문과 틈이 일정한지\n• 필름 전 문틀 찍힘 보수",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c7-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-30",
+"order": 1,
+"title": "벽지·천장지 품번",
+"detail": "• 벽 에덴바이오 산소 5211 (LP24 29쪽)\n• 천장 자연 6001\n• 롤 포장지 라벨 사진",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c7-4": {
+"kind": "check",
+"group": "",
+"date": "2026-12-31",
+"order": 1,
+"title": "벽지 마감",
+"detail": "• 이음새가 벌어지지 않았는지\n• 들뜸·기포, 콘센트·스위치 둘레 마감",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c8-4": {
+"kind": "check",
+"group": "",
+"date": "2027-01-04",
+"order": 1,
+"title": "조명·스위치·콘센트",
+"detail": "• 모든 등을 켜 보고 안 켜지는 등\n• 스위치·콘센트 아펠라 화이트\n• 콘센트마다 휴대폰 충전기 꽂아 보기",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c8-1": {
+"kind": "check",
+"group": "",
+"date": "2027-01-05",
+"order": 1,
+"title": "마루",
+"detail": "• 구정 그랜드 165 브라이트 오크\n• 걸어 다니며 들뜸·삐걱 소리\n• 걸레받이 영림 194, 벽과 틈 없는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c8-3": {
+"kind": "check",
+"group": "",
+"date": "2027-01-06",
+"order": 1,
+"title": "싱크대",
+"detail": "• 도어 한솔 도브 화이트, 목찬넬\n• 상판 아스펜 아이스버그 이음매\n• 후드 HRH-90S 작동, 싱크볼 백조 780 물 빠짐\n• 서랍 3단 부드럽게 열리는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c8-6": {
+"kind": "check",
+"group": "",
+"date": "2027-01-07",
+"order": 1,
+"title": "시스템 에어컨",
+"detail": "• 4대 모두 냉난방 돌려 보기\n• 리모컨, 배수 호스 물 떨어짐",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c8-2": {
+"kind": "check",
+"group": "",
+"date": "2027-01-08",
+"order": 1,
+"title": "문·손잡이",
+"detail": "• 모든 문 여닫기, 바닥에 끌리지 않는지\n• 손잡이 80SN, 잠금",
+"done": false,
+"photos": [],
+"note": ""
+},
+"c8-5": {
+"kind": "check",
+"group": "",
+"date": "2027-01-08",
+"order": 2,
+"title": "욕실·물",
+"detail": "• 수전·샤워기 물 틀어 보기, 온수 나오는지\n• 거실 욕실 휴젠트 환풍기, 안방 욕실 환풍기\n• 변기 물 내리기, 바닥 배수",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261208-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-08",
+"order": 1,
+"title": "철거 범위 확인",
+"detail": "• 거실 등박스, 현관·입구방 조적벽, 주방 조적벽, 베란다 창고문·선반이 다 철거됐는지\n• 안쪽방 기존 확장부 천장·벽 단열재 철거\n• 남겨야 할 벽·배관을 건드리지 않았는지 사진",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261208-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-08",
+"order": 2,
+"title": "현관 바닥·주방 벽 타일 철거",
+"detail": "• 현관 바닥 타일, 주방 벽 타일 일부 철거\n• 문·왁구·문턱 제거 후 바닥 미장 상태",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261209-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-09",
+"order": 2,
+"title": "KCC 뉴프레임 26mm 표기",
+"detail": "• 프레임 스티커에 KCC·뉴프레임\n• 유리 사이 간봉에 KCC 표기, 두께 26mm 복층\n• 확장부 바깥 창은 로이유리(라이터 불꽃 하나만 색이 다르게 비침)",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261209-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-09",
+"order": 3,
+"title": "틀과 벽 사이 우레탄 폼",
+"detail": "• 틀과 벽 사이 틈에 폼이 끝까지 찼는지 (마감하면 안 보이니 꼭 사진)\n• 틀이 수평·수직으로 반듯한지, 손으로 밀어 흔들리지 않는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261209-3": {
+"kind": "check",
+"group": "",
+"date": "2026-12-09",
+"order": 4,
+"title": "창 여닫기·잠금",
+"detail": "• 모든 창을 끝까지 열고 닫아 걸림 없는지\n• 잠금장치가 딱 맞게 걸리는지\n• 터닝도어는 안으로 젖히기·활짝 열기 둘 다\n• 방충망, 하단 물구멍 막힘, 유리 흠집",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261210-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-10",
+"order": 2,
+"title": "시스템 에어컨 배관 경로",
+"detail": "• 시스템 에어컨 4대 실내기 위치 (거실·안방·입구방·안쪽방)\n• 배관이 지나가는 천장 자리, 실외기까지 경로\n• 단 내림 4곳 높이와 범위\n• 배관 보온재가 빈틈없이 감겼는지 사진",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261211-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-11",
+"order": 3,
+"title": "싱크 수도 앵글밸브",
+"detail": "• 싱크대 냉·온수 앵글밸브 2개가 새로 달렸는지\n• 식기세척기용 분기 밸브 자리\n• 물 틀어 보고 새는 곳 없는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261216-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-16",
+"order": 2,
+"title": "일괄 소등 스위치",
+"detail": "• 현관 일괄 소등 스위치 선이 들어갔는지\n• 어떤 등이 같이 꺼지는지 사장님과 맞추기",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261216-2": {
+"kind": "check",
+"group": "",
+"date": "2026-12-16",
+"order": 3,
+"title": "T3 간접등 배선",
+"detail": "• 욕실 2곳 거울장 하단, 싱크대 상부장 하단, 신발장 하단 T3 선\n• 스위치는 어디서 켜는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261217-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-17",
+"order": 3,
+"title": "거실 실링팬 천장 보강",
+"detail": "• 실링팬 무게를 받칠 보강목이 천장에 들어갔는지 사진\n• 위치가 거실 가운데 맞는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261218-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-18",
+"order": 2,
+"title": "입구방 ㄱ자 가벽",
+"detail": "• 입구방 조적벽 철거 자리 ㄱ자 가벽 모양·위치\n• 가벽 양쪽 콘센트 자리",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261221-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-21",
+"order": 2,
+"title": "욕실 창문 막음",
+"detail": "• 욕실 창을 막고 안쪽에 타일 선반 놓을 수 있게 했는지\n• 막은 자리 방수",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d261222-1": {
+"kind": "check",
+"group": "",
+"date": "2026-12-22",
+"order": 2,
+"title": "9mm 문선·PVC 슬림 마이너스 몰딩",
+"detail": "• 전체 문 + 왁구 + 거실 전면 9mm 문선\n• PVC 슬림 마이너스 몰딩 모서리 이음",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d270104-1": {
+"kind": "check",
+"group": "",
+"date": "2027-01-04",
+"order": 2,
+"title": "조명 개수·위치 다시 보기",
+"detail": "• 방마다 다운라이트 개수\n• 일괄 소등, T3 간접등 켜 보기\n• 거실 실링팬 돌려 보기",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d270106-1": {
+"kind": "check",
+"group": "",
+"date": "2027-01-06",
+"order": 2,
+"title": "인덕션 타공 크기",
+"detail": "• 인덕션 타공이 기존 제품 크기에 맞는지 (직접 올려 보기)\n• 식기세척기 자리, 냉장고장 1.7m에 2대 들어가는지",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d270107-1": {
+"kind": "check",
+"group": "",
+"date": "2027-01-07",
+"order": 2,
+"title": "수납장 손잡이 백색 스마트바",
+"detail": "• 신발장·전실·안방 베란다 수납장 손잡이 백색 스마트바\n• 문짝 수평, 닫힐 때 부딪힘\n• 신발장 하단 띄움",
+"done": false,
+"photos": [],
+"note": ""
+},
+"d270108-1": {
+"kind": "check",
+"group": "",
+"date": "2027-01-08",
+"order": 3,
+"title": "남은 하자 사진 정리",
+"detail": "• 하자를 사진으로 모아 한 번에 사장님께 보내기\n• 입주 청소 후 남은 먼지·실리콘 자국",
+"done": false,
+"photos": [],
+"note": ""
+},
+"m1-01": {
+"kind": "material",
+"group": "m1",
+"order": 1,
+"title": "바닥 강마루",
+"model": "구정마루 그랜드 165 브라이트 오크",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-02": {
+"kind": "material",
+"group": "m1",
+"order": 2,
+"title": "걸레받이 (마루 구간)",
+"model": "영림 194",
+"detail": "백색, 문과 같이 주문 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-03": {
+"kind": "material",
+"group": "m1",
+"order": 3,
+"title": "방문",
+"model": "주백색 · 영림 194 색상",
+"detail": "문·문틀 교체 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-04": {
+"kind": "material",
+"group": "m1",
+"order": 4,
+"title": "문틀·문선 필름",
+"model": "PS160",
+"detail": "전체 몰딩·문선·문틀, 9mm 문선 (기록지 확인. 녹음의 TS-160은 잘못 들린 것)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-05": {
+"kind": "material",
+"group": "m1",
+"order": 5,
+"title": "몰딩",
+"model": "PVC 슬림 마이너스 몰딩",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-06": {
+"kind": "material",
+"group": "m1",
+"order": 6,
+"title": "방문 손잡이",
+"model": "80SN",
+"detail": "네모난 형 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-07": {
+"kind": "material",
+"group": "m1",
+"order": 7,
+"title": "스위치·콘센트",
+"model": "아펠라 화이트",
+"detail": "기록지 확인",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-08": {
+"kind": "material",
+"group": "m1",
+"order": 8,
+"title": "벽지",
+"model": "에덴바이오 산소 5211 (LP24, 29p)",
+"detail": "거실·안방·안쪽방·입구방 같은 벽지. 기록지 손글씨라 번호를 샘플북과 한 번 대조",
+"warn": true,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-09": {
+"kind": "material",
+"group": "m1",
+"order": 9,
+"title": "천장지",
+"model": "에덴바이오 자연 6001",
+"detail": "흰색 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-10": {
+"kind": "material",
+"group": "m1",
+"order": 10,
+"title": "베란다 탄성코트",
+"model": "무펄",
+"detail": "두 샘플 중 연한 쪽",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-11": {
+"kind": "material",
+"group": "m1",
+"order": 11,
+"title": "샤시",
+"model": "KCC 뉴프레임 26mm 페어",
+"detail": "전체 투명, 터닝도어 1곳만 미스트. 확장부 바깥 창 로이유리. 안방 샤시 하단 철거",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-12": {
+"kind": "material",
+"group": "m1",
+"order": 12,
+"title": "조명",
+"model": "3인치 다운라이트 68~70개",
+"detail": "전체 3인치, 베란다는 기본 등. 식탁등은 직접 준비",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-13": {
+"kind": "material",
+"group": "m1",
+"order": 13,
+"title": "실링팬 (거실)",
+"model": "로슬러 52인치",
+"detail": "안방은 아직 미정",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m1-14": {
+"kind": "material",
+"group": "m1",
+"order": 14,
+"title": "걸레받이 (현관·세탁실)",
+"model": "타일 걸레받이",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-01": {
+"kind": "material",
+"group": "m2",
+"order": 1,
+"title": "벽·바닥 타일",
+"model": "BT6150 600각",
+"detail": "아이보리, 메지 아이보리. 벽 타일도 같은 품번인지 확인",
+"warn": true,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-02": {
+"kind": "material",
+"group": "m2",
+"order": 2,
+"title": "변기",
+"model": "대림바스 CC-724",
+"detail": "투피스",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-03": {
+"kind": "material",
+"group": "m2",
+"order": 3,
+"title": "세면기",
+"model": "CL-384",
+"detail": "기록지 확인",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-04": {
+"kind": "material",
+"group": "m2",
+"order": 4,
+"title": "세면 수전",
+"model": "TB340",
+"detail": "무광, 각진 디자인 (기록지 확인. 녹음의 TV-340은 잘못 들린 것)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-05": {
+"kind": "material",
+"group": "m2",
+"order": 5,
+"title": "샤워 수전·슬라이드바",
+"model": "TB600 + 슬라이드바 TA307",
+"detail": "무광 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-06": {
+"kind": "material",
+"group": "m2",
+"order": 6,
+"title": "욕실 액세서리",
+"model": "TC04A, 코너 선반 TC04B",
+"detail": "2단 수건 선반은 수건걸이 위쪽에 설치",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-07": {
+"kind": "material",
+"group": "m2",
+"order": 7,
+"title": "거울 수납장",
+"model": "1300×600",
+"detail": "안쪽 220V 콘센트 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-08": {
+"kind": "material",
+"group": "m2",
+"order": 8,
+"title": "젠다이",
+"model": "아스펜 아이스버그",
+"detail": "젠다이 끝까지 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-09": {
+"kind": "material",
+"group": "m2",
+"order": 9,
+"title": "샤워 파티션",
+"model": "투명, 가로 750 + 젠다이 따내기",
+"detail": "샤워룸으로 진행",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m2-10": {
+"kind": "material",
+"group": "m2",
+"order": 10,
+"title": "천장·환풍기",
+"model": "민형 천장, 휴젠트 (직접 준비)",
+"detail": "기록지에는 거실 욕실 쪽에 휴젠트로 적혀 있음",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m3-01": {
+"kind": "material",
+"group": "m3",
+"order": 1,
+"title": "벽·바닥 타일",
+"model": "바닥 BT395 300각 · 벽 BT37195 300×600 세로",
+"detail": "메지 아이보리. 손글씨라 품번 한 번 대조",
+"warn": true,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m3-02": {
+"kind": "material",
+"group": "m3",
+"order": 2,
+"title": "변기",
+"model": "대림바스 CC-724",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m3-03": {
+"kind": "material",
+"group": "m3",
+"order": 3,
+"title": "세면기",
+"model": "CL-384",
+"detail": "기록지 안방 쪽은 CL-364처럼 보여서 같은 모델인지 확인",
+"warn": true,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m3-04": {
+"kind": "material",
+"group": "m3",
+"order": 4,
+"title": "겸용 수전",
+"model": "N360",
+"detail": "샤워 겸용 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m3-05": {
+"kind": "material",
+"group": "m3",
+"order": 5,
+"title": "욕실 액세서리",
+"model": "TC03, TC04B",
+"detail": "기록지 확인",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m3-06": {
+"kind": "material",
+"group": "m3",
+"order": 6,
+"title": "거울 수납장",
+"model": "1100×600",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m3-07": {
+"kind": "material",
+"group": "m3",
+"order": 7,
+"title": "천장·환풍기",
+"model": "민형 천장, 기본형 환풍기",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-01": {
+"kind": "material",
+"group": "m4",
+"order": 1,
+"title": "싱크대 도어",
+"model": "한솔 PET 도브 화이트",
+"detail": "목찬넬, 상부장 일반형",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-02": {
+"kind": "material",
+"group": "m4",
+"order": 2,
+"title": "상판",
+"model": "아스펜 아이스버그",
+"detail": "인조대리석 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-03": {
+"kind": "material",
+"group": "m4",
+"order": 3,
+"title": "후드",
+"model": "하츠 허리케인 HRH-90S 실버",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-04": {
+"kind": "material",
+"group": "m4",
+"order": 4,
+"title": "싱크볼",
+"model": "백조 780 사각 (SQS780)",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-05": {
+"kind": "material",
+"group": "m4",
+"order": 5,
+"title": "주방 수전",
+"model": "무광 거위목 (하츠로 적힌 듯)",
+"detail": "정확한 모델명은 사장님께 확인",
+"warn": true,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-06": {
+"kind": "material",
+"group": "m4",
+"order": 6,
+"title": "주방 벽 타일",
+"model": "BT36051 300×600",
+"detail": "라이트 그레이 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-07": {
+"kind": "material",
+"group": "m4",
+"order": 7,
+"title": "하부장 구성",
+"model": "900 서랍 3단",
+"detail": "식기세척기 자리는 끝쪽",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-08": {
+"kind": "material",
+"group": "m4",
+"order": 8,
+"title": "냉장고장",
+"model": "2대 들어가는 1.7m",
+"detail": "냉장고 900×900×1800, 김치냉장고 750×800×1800 기준",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m4-09": {
+"kind": "material",
+"group": "m4",
+"order": 9,
+"title": "인덕션 타공",
+"model": "인덕션 직접 준비",
+"detail": "타공 크기 문자로 확인",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m5-01": {
+"kind": "material",
+"group": "m5",
+"order": 1,
+"title": "현관·전실 바닥 타일",
+"model": "BT6043 600각",
+"detail": "아이보리 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m5-02": {
+"kind": "material",
+"group": "m5",
+"order": 2,
+"title": "신발장",
+"model": "백색 스마트바 손잡이, 하단 띄움",
+"detail": "폭 1.23m",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m5-03": {
+"kind": "material",
+"group": "m5",
+"order": 3,
+"title": "전실 수납장",
+"model": "문 2짝, 백색 스마트바",
+"detail": "하부 1200 비움, 선반 2개",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m5-04": {
+"kind": "material",
+"group": "m5",
+"order": 4,
+"title": "현관문 필름",
+"model": "PNT02",
+"detail": "현관 문 + 문틀 전면 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m5-05": {
+"kind": "material",
+"group": "m5",
+"order": 5,
+"title": "도어락",
+"model": "게이트맨 푸시풀 500R",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m5-06": {
+"kind": "material",
+"group": "m5",
+"order": 6,
+"title": "비디오폰",
+"model": "경동 7인치",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m6-01": {
+"kind": "material",
+"group": "m6",
+"order": 1,
+"title": "안방 베란다 수납장",
+"model": "문 2짝 + T선반, 백색 스마트바",
+"detail": "하부 1200",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m6-02": {
+"kind": "material",
+"group": "m6",
+"order": 2,
+"title": "베란다 바닥 타일",
+"model": "BT33063 300각",
+"detail": "라이트 그레이 (기록지 확인)",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m6-03": {
+"kind": "material",
+"group": "m6",
+"order": 3,
+"title": "세탁실 바닥",
+"model": "BT33063 300각 + 13T 이지보드",
+"detail": "베란다 바닥과 같은 타일",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m6-04": {
+"kind": "material",
+"group": "m6",
+"order": 4,
+"title": "주방 확장부 선반",
+"model": "3개",
+"detail": "",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+},
+"m6-05": {
+"kind": "material",
+"group": "m6",
+"order": 5,
+"title": "전동 빨래건조대",
+"model": "고객 구매",
+"detail": "220V 전기 서비스",
+"warn": false,
+"status": "",
+"photos": [],
+"note": ""
+}
+},
+"days": {
+"2026-12-07": {
+"works": [
+{
+"t": "도시가스 계량기 제거",
+"cat": "demo",
+"s": "가스"
+},
+{
+"t": "철거·설비·방수",
+"cat": "demo",
+"s": "철거"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-08": {
+"works": [
+{
+"t": "철거·설비·방수",
+"cat": "demo",
+"s": "철거"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-09": {
+"works": [
+{
+"t": "샤시 설치",
+"cat": "sash",
+"s": "샤시"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-10": {
+"works": [
+{
+"t": "철거·설비·방수",
+"cat": "demo",
+"s": "철거"
+},
+{
+"t": "시스템 에어컨 배관",
+"cat": "hvac",
+"s": "배관"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-11": {
+"works": [
+{
+"t": "철거·설비·방수",
+"cat": "demo",
+"s": "철거"
+}
+],
+"note": "",
+"photos": [],
+"star": true,
+"why": "방수는 타일로 덮이면 다시 볼 수 없어요. 방수 높이와 배수구 둘레를 사진으로 남기세요."
+},
+"2026-12-14": {
+"works": [
+{
+"t": "전기",
+"cat": "elec",
+"s": "전기"
+},
+{
+"t": "철거·설비·방수",
+"cat": "demo",
+"s": "철거"
+}
+],
+"note": "",
+"photos": [],
+"star": true,
+"why": "전기 공사 시작 날이에요. 추가 콘센트 위치를 벽에 직접 표시해 줘야 해요."
+},
+"2026-12-15": {
+"works": [
+{
+"t": "전기",
+"cat": "elec",
+"s": "전기"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-16": {
+"works": [
+{
+"t": "전기 마감",
+"cat": "elec",
+"s": "전기"
+}
+],
+"note": "",
+"photos": [],
+"star": true,
+"why": "전기 마감 날이에요. 목공이 벽·천장을 덮기 전에 배선 위치를 확인할 마지막 기회예요."
+},
+"2026-12-17": {
+"works": [
+{
+"t": "목공 (바닥 마루)",
+"cat": "wood",
+"s": "목공"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-18": {
+"works": [
+{
+"t": "목공",
+"cat": "wood",
+"s": "목공"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-21": {
+"works": [
+{
+"t": "목공",
+"cat": "wood",
+"s": "목공"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-22": {
+"works": [
+{
+"t": "목공 마감",
+"cat": "wood",
+"s": "목공"
+},
+{
+"t": "타일",
+"cat": "tile",
+"s": "타일"
+}
+],
+"note": "",
+"photos": [],
+"star": true,
+"why": "목공 마감과 타일 시작이 겹쳐요. 문틀·몰딩을 보고 타일 박스 품번을 대조하세요."
+},
+"2026-12-23": {
+"works": [
+{
+"t": "타일",
+"cat": "tile",
+"s": "타일"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-24": {
+"works": [
+{
+"t": "타일 마감",
+"cat": "tile",
+"s": "타일"
+}
+],
+"note": "",
+"photos": [],
+"star": true,
+"why": "타일 마감 날이에요. 물을 뿌려 배수와 줄눈, 들뜸을 확인하세요."
+},
+"2026-12-25": {
+"works": [
+{
+"t": "성탄절",
+"cat": "holi",
+"s": "성탄절"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-28": {
+"works": [
+{
+"t": "탄성 코트",
+"cat": "fin",
+"s": "탄성"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-29": {
+"works": [
+{
+"t": "필름",
+"cat": "fin",
+"s": "필름"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-30": {
+"works": [
+{
+"t": "도배",
+"cat": "fin",
+"s": "도배"
+}
+],
+"note": "",
+"photos": []
+},
+"2026-12-31": {
+"works": [
+{
+"t": "도배 마감",
+"cat": "fin",
+"s": "도배"
+}
+],
+"note": "",
+"photos": [],
+"star": true,
+"why": "도배 마감 날이에요. 벽지 품번과 이음새를 보고, 필름·탄성코트도 같이 확인하세요."
+},
+"2027-01-01": {
+"works": [
+{
+"t": "신정",
+"cat": "holi",
+"s": "신정"
+}
+],
+"note": "",
+"photos": []
+},
+"2027-01-04": {
+"works": [
+{
+"t": "조명·스위치·철물",
+"cat": "fit",
+"s": "조명"
+}
+],
+"note": "",
+"photos": []
+},
+"2027-01-05": {
+"works": [
+{
+"t": "바닥 (마루)",
+"cat": "fit",
+"s": "마루"
+}
+],
+"note": "",
+"photos": []
+},
+"2027-01-06": {
+"works": [
+{
+"t": "싱크대",
+"cat": "fit",
+"s": "싱크대"
+}
+],
+"note": "",
+"photos": [],
+"star": true,
+"why": "싱크대 설치 날이에요. 인덕션 타공과 냉장고장 크기를 현장에서 맞춰 봐야 해요."
+},
+"2027-01-07": {
+"works": [
+{
+"t": "시스템 붙박이장",
+"cat": "fit",
+"s": "붙박이"
+},
+{
+"t": "시스템 에어컨 설치",
+"cat": "hvac",
+"s": "에어컨"
+}
+],
+"note": "",
+"photos": []
+},
+"2027-01-08": {
+"works": [
+{
+"t": "입주 청소",
+"cat": "clean",
+"s": "청소"
+}
+],
+"note": "",
+"photos": [],
+"star": true,
+"why": "입주 청소 날, 최종 점검이에요. 하자를 사진으로 모아 한 번에 전달하세요."
+}
+}
+}
